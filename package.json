@@ -1,0 +1,14 @@
+{
+  "name": "signallens-research-desk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Source-first research desk for market event review",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "demo": "node research.mjs --demo"
+  }
+}
